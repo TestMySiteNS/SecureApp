@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "741224204986",
+    "project_id": "servermsgapp",
+    "storage_bucket": "servermsgapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:741224204986:android:244eabbb33e5a0abad1083",
+        "android_client_info": {
+          "package_name": "com.qasim.servermsgapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8mk47r-DPS_0SRc9CQWiJqNritd_Uo-8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

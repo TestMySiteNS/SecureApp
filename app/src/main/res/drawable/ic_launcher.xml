@@ -1,0 +1,16 @@
+<!-- Icon for Android 7.x (API 24-25). Android 8+ uses drawable-anydpi-v26/ic_launcher.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M0,54 a54,54 0 1 0 108,0 a54,54 0 1 0 -108,0 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,36 h32 a4,4 0 0 1 4,4 v22 a4,4 0 0 1 -4,4 h-20 l-8,8 v-8 h-4 a4,4 0 0 1 -4,-4 v-22 a4,4 0 0 1 4,-4 z" />
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M43.5,51 a2.5,2.5 0 1 0 5,0 a2.5,2.5 0 1 0 -5,0 z M51.5,51 a2.5,2.5 0 1 0 5,0 a2.5,2.5 0 1 0 -5,0 z M59.5,51 a2.5,2.5 0 1 0 5,0 a2.5,2.5 0 1 0 -5,0 z" />
+</vector>
